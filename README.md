@@ -1,5 +1,7 @@
 # ServeRest — Cypress API & E2E Test Automation
 
+[![Cypress tests](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml/badge.svg?branch=main)](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml)
+
 Automated test suite for [ServeRest](https://serverest.dev/), a public e-commerce API with a React frontend ([front.serverest.dev](https://front.serverest.dev)).
 It covers **10 risk-prioritized scenarios**: 5 API and 5 frontend end-to-end (E2E). All are written with Cypress.
 
