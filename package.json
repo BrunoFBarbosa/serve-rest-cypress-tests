@@ -1,0 +1,35 @@
+{
+  "name": "serverest-cypress",
+  "version": "1.0.0",
+  "description": "Cypress Framework For ServeRest Application",
+  "main": "index.js",
+  "keywords": [
+    "cypress"
+  ],
+  "engines": {
+    "node": "^22.13.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "test:ui": "cypress run --spec \"cypress/e2e/ui/**/*.cy.js\"",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@faker-js/faker": "^10.6.0",
+    "cypress": "^16.5.0",
+    "dotenv": "^16.3.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-cypress": "^7.2.0",
+    "globals": "^17.15.0",
+    "lint-staged": "^15.2.9"
+  },
+  "lint-staged": {
+    "cypress/**/*.{js,jsx,ts,tsx}": [
+      "eslint --fix"
+    ]
+  }
+}
