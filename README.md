@@ -1,6 +1,6 @@
 # ServeRest — Cypress API & E2E Test Automation
 
-[![Cypress tests](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml/badge.svg?branch=main)](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml)
+[![Cypress tests](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml/badge.svg?branch=master)](https://github.com/BrunoFBarbosa/serve-rest-cypress-tests/actions/workflows/cypress.yml)
 
 Automated test suite for [ServeRest](https://serverest.dev/), a public e-commerce API with a React frontend ([front.serverest.dev](https://front.serverest.dev)).
 It covers **10 risk-prioritized scenarios**: 5 API and 5 frontend end-to-end (E2E). All are written with Cypress.
@@ -109,7 +109,7 @@ These tests cover most of the application's happy path from a user's perspective
 
 ## Continuous Integration
 
-The GitHub Actions workflow (`.github/workflows/cypress.yml`) runs on every push to `main`, on pull requests and manually. It runs the lint first and then the API and UI suites in parallel on Chrome. Screenshots of failed tests are uploaded as artifacts.
+The GitHub Actions workflow (`.github/workflows/cypress.yml`) runs on every push to `master`, on pull requests and manually. It runs the lint first and then the API and UI suites in parallel on Chrome. Screenshots of failed tests are uploaded as artifacts.
 
 ## Project structure
 
