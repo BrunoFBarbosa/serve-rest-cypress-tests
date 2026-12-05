@@ -2,7 +2,6 @@
   "name": "serverest-cypress",
   "version": "1.0.0",
   "description": "Cypress Framework For ServeRest Application",
-  "main": "index.js",
   "keywords": [
     "cypress"
   ],
